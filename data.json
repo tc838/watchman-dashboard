@@ -1,24 +1,24 @@
 {
  "generatedAt": "2026-12-21T08:29-07:00",
  "kpi": {
-  "open_count": 63,
-  "open_value": 1295761.66,
-  "active_count": 61,
-  "active_value": 1285761.66,
+  "open_count": 71,
+  "open_value": 1348761.66,
+  "active_count": 69,
+  "active_value": 1338761.66,
   "won_count": 29,
   "won_value": 336040.7,
-  "lost_count": 324,
-  "lost_value": 2715994.01
+  "lost_count": 389,
+  "lost_value": 3218878.51
  },
  "by_stage": {
   "New Lead": {
-   "count": 13,
+   "count": 17,
    "value": 20000.0,
    "color": "#DC2626"
   },
   "Contacted/Working on It": {
-   "count": 1,
-   "value": 5000.0,
+   "count": 5,
+   "value": 58000.0,
    "color": "#EA580C"
   },
   "Appointment Set": {
@@ -32,13 +32,13 @@
    "color": "#64748B"
   },
   "Estimate Sent/Follow Up": {
-   "count": 14,
-   "value": 865421.6599999999,
+   "count": 13,
+   "value": 857221.6599999999,
    "color": "#4F46E5"
   },
   "Long-Term Nurture": {
-   "count": 29,
-   "value": 200340.0,
+   "count": 30,
+   "value": 208540.0,
    "color": "#64748B"
   },
   "Contract Signed/WON": {
@@ -54,8 +54,8 @@
  },
  "owners": {
   "Tym M": {
-   "count": 31,
-   "value": 85000.0
+   "count": 39,
+   "value": 138000.0
   },
   "Joshua Z": {
    "count": 25,
@@ -202,12 +202,92 @@
    "flag": "New Lead \u00b7 3d no stage move"
   },
   {
+   "id": "krBrrNoKQX5otsRXjMeK",
+   "name": "Deb Marquez - Something else",
+   "value": 0.0,
+   "stage": "New Lead",
+   "owner": "Tym M",
+   "days": 2,
+   "tasks": 1,
+   "flag": "New Lead \u00b7 2d no stage move"
+  },
+  {
+   "id": "KYsUKqHsnGvefjeqTMyg",
+   "name": "Doug Gardner - Backyard workshop foundation (Angi)",
+   "value": 0.0,
+   "stage": "New Lead",
+   "owner": "Tym M",
+   "days": 0,
+   "tasks": 0,
+   "flag": null
+  },
+  {
+   "id": "m950aGZ3dTlfvhVAFHZW",
+   "name": "Barbara Hoida - Driveway replacement (Angi)",
+   "value": 0.0,
+   "stage": "New Lead",
+   "owner": "Tym M",
+   "days": 0,
+   "tasks": 1,
+   "flag": null
+  },
+  {
+   "id": "gVx1RCKDfrQgiluuN17K",
+   "name": "Fredrick Samuels - New home foundation",
+   "value": 0.0,
+   "stage": "New Lead",
+   "owner": "Tym M",
+   "days": 0,
+   "tasks": 1,
+   "flag": null
+  },
+  {
    "id": "Qqfs1yLUsBLqbyAcC1ZX",
    "name": "Raymond Ortiz",
    "value": 5000.0,
    "stage": "Contacted/Working on It",
    "owner": "Tym M",
    "days": 3,
+   "tasks": 1,
+   "flag": null
+  },
+  {
+   "id": "aneiytGHQODsi9j8Ct5l",
+   "name": "Steven Schultz",
+   "value": 5000.0,
+   "stage": "Contacted/Working on It",
+   "owner": "Tym M",
+   "days": 0,
+   "tasks": 1,
+   "flag": null
+  },
+  {
+   "id": "vIo659tTLO6MQlDKYuAF",
+   "name": "Linda Bailey",
+   "value": 5000.0,
+   "stage": "Contacted/Working on It",
+   "owner": "Tym M",
+   "days": 0,
+   "tasks": 1,
+   "flag": null
+  },
+  {
+   "id": "MI0DFMs8I9woDyD2Ao2W",
+   "name": "Victoria Viola",
+   "value": 5000.0,
+   "stage": "Contacted/Working on It",
+   "owner": "Tym M",
+   "days": 0,
+   "tasks": 1,
+   "flag": null
+  },
+  {
+   "id": "AtoCIpPHRPJbna5yOcaD",
+   "name": "Robert Pelletier",
+   "value": 38000.0,
+   "stage": "Contacted/Working on It",
+   "owner": "Tym M",
+   "days": 0,
    "tasks": 1,
    "flag": null
   },
@@ -280,16 +360,6 @@
    "days": 47,
    "tasks": 0,
    "flag": "Estimate Sent \u00b7 47d no stage move"
-  },
-  {
-   "id": "djMHHCtk9cqoZjeLZLfB",
-   "name": "Sue Dieter",
-   "value": 8200.0,
-   "stage": "Estimate Sent/Follow Up",
-   "owner": "Joshua Z",
-   "days": 39,
-   "tasks": 0,
-   "flag": "Estimate Sent \u00b7 39d no stage move"
   },
   {
    "id": "XT7vZGWE1tsfsqibZ6Zi",
@@ -679,6 +749,16 @@
    "owner": "Tym M",
    "days": 3,
    "tasks": 1,
+   "flag": null
+  },
+  {
+   "id": "djMHHCtk9cqoZjeLZLfB",
+   "name": "Sue Dieter",
+   "value": 8200.0,
+   "stage": "Long-Term Nurture",
+   "owner": "Joshua Z",
+   "days": 0,
+   "tasks": 0,
    "flag": null
   },
   {
@@ -1801,6 +1881,10 @@
  "risks": [
   {
    "type": "Stale",
+   "text": "Deb Marquez - Something else \u2014 New Lead \u00b7 2d no stage move, $0 (Tym M)"
+  },
+  {
+   "type": "Stale",
    "text": "Marrin M - Patio slab (GC) \u2014 New Lead \u00b7 3d no stage move, $0 (Tym M)"
   },
   {
@@ -1886,14 +1970,6 @@
   {
    "type": "Stale",
    "text": "Smith Residence - Foundation & Flatwork (Hunt / NBI) \u2014 Needs Proposal \u00b7 5d no stage move, $125,000 (Joshua Z)"
-  },
-  {
-   "type": "Stale",
-   "text": "Sue Dieter \u2014 Estimate Sent \u00b7 39d no stage move, $8,200 (Joshua Z)"
-  },
-  {
-   "type": "Estimate no follow-up",
-   "text": "Sue Dieter \u2014 $8,200, 39d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Stale",
