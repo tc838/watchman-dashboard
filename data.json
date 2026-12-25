@@ -1,10 +1,10 @@
 {
- "generatedAt": "2026-12-24T08:29-07:00",
+ "generatedAt": "2026-12-25T08:27-07:00",
  "kpi": {
-  "open_count": 67,
-  "open_value": 1703227.52,
-  "active_count": 66,
-  "active_value": 1698227.52,
+  "open_count": 69,
+  "open_value": 1708227.52,
+  "active_count": 68,
+  "active_value": 1703227.52,
   "won_count": 31,
   "won_value": 354757.95,
   "lost_count": 396,
@@ -12,12 +12,12 @@
  },
  "by_stage": {
   "New Lead": {
-   "count": 16,
-   "value": 20000.0,
+   "count": 17,
+   "value": 25000.0,
    "color": "#DC2626"
   },
   "Contacted/Working on It": {
-   "count": 4,
+   "count": 5,
    "value": 53000.0,
    "color": "#EA580C"
   },
@@ -32,13 +32,13 @@
    "color": "#64748B"
   },
   "Estimate Sent/Follow Up": {
-   "count": 13,
-   "value": 1101669.02,
+   "count": 12,
+   "value": 1047355.0900000001,
    "color": "#4F46E5"
   },
   "Long-Term Nurture": {
-   "count": 32,
-   "value": 523558.5,
+   "count": 33,
+   "value": 577872.43,
    "color": "#64748B"
   },
   "Contract Signed/WON": {
@@ -54,8 +54,8 @@
  },
  "owners": {
   "Tym M": {
-   "count": 32,
-   "value": 113000.0
+   "count": 34,
+   "value": 118000.0
   },
   "Joshua Z": {
    "count": 28,
@@ -77,9 +77,9 @@
    "value": 0.0,
    "stage": "New Lead",
    "owner": "Tym M",
-   "days": 27,
+   "days": 28,
    "tasks": 1,
-   "flag": "New Lead \u00b7 27d no stage move"
+   "flag": "New Lead \u00b7 28d no stage move"
   },
   {
    "id": "iGIlAhr6RnZpzwGaM2kI",
@@ -87,9 +87,9 @@
    "value": 0.0,
    "stage": "New Lead",
    "owner": "Tym M",
-   "days": 26,
+   "days": 27,
    "tasks": 1,
-   "flag": "New Lead \u00b7 26d no stage move"
+   "flag": "New Lead \u00b7 27d no stage move"
   },
   {
    "id": "LnO6KVJau4d8dRbDFakt",
@@ -97,9 +97,9 @@
    "value": 5000.0,
    "stage": "New Lead",
    "owner": "Tym M",
-   "days": 18,
+   "days": 19,
    "tasks": 1,
-   "flag": "New Lead \u00b7 18d no stage move"
+   "flag": "New Lead \u00b7 19d no stage move"
   },
   {
    "id": "XIkpRZHKSdXZCYucoyEB",
@@ -107,9 +107,9 @@
    "value": 0.0,
    "stage": "New Lead",
    "owner": "Tym M",
-   "days": 16,
+   "days": 17,
    "tasks": 1,
-   "flag": "New Lead \u00b7 16d no stage move"
+   "flag": "New Lead \u00b7 17d no stage move"
   },
   {
    "id": "tDWqIhXsqfXeXIwJzGfE",
@@ -117,9 +117,9 @@
    "value": 5000.0,
    "stage": "New Lead",
    "owner": "Tym M",
-   "days": 15,
+   "days": 16,
    "tasks": 1,
-   "flag": "New Lead \u00b7 15d no stage move"
+   "flag": "New Lead \u00b7 16d no stage move"
   },
   {
    "id": "yeLqEvOaKSQF6nzQmdxd",
@@ -127,9 +127,9 @@
    "value": 0.0,
    "stage": "New Lead",
    "owner": "Tym M",
-   "days": 12,
+   "days": 13,
    "tasks": 1,
-   "flag": "New Lead \u00b7 12d no stage move"
+   "flag": "New Lead \u00b7 13d no stage move"
   },
   {
    "id": "9cH9TI3kZo55wSQ1hpJa",
@@ -137,9 +137,9 @@
    "value": 5000.0,
    "stage": "New Lead",
    "owner": "Tym M",
-   "days": 9,
+   "days": 10,
    "tasks": 1,
-   "flag": "New Lead \u00b7 9d no stage move"
+   "flag": "New Lead \u00b7 10d no stage move"
   },
   {
    "id": "d4K3mKzphdFvA69DYHFB",
@@ -147,9 +147,19 @@
    "value": 0.0,
    "stage": "New Lead",
    "owner": "Tym M",
-   "days": 9,
+   "days": 10,
    "tasks": 1,
-   "flag": "New Lead \u00b7 9d no stage move"
+   "flag": "New Lead \u00b7 10d no stage move"
+  },
+  {
+   "id": "7U9ENMMjWnBD2f0TXbH7",
+   "name": "Jeff Johnson - Garage or shop foundation",
+   "value": 0.0,
+   "stage": "New Lead",
+   "owner": "Tym M",
+   "days": 7,
+   "tasks": 1,
+   "flag": "New Lead \u00b7 7d no stage move"
   },
   {
    "id": "pYMnWihcE1P2BNfAKmL9",
@@ -172,14 +182,14 @@
    "flag": "New Lead \u00b7 6d no stage move"
   },
   {
-   "id": "7U9ENMMjWnBD2f0TXbH7",
-   "name": "Jeff Johnson - Garage or shop foundation",
-   "value": 0.0,
+   "id": "eG53FBQBtdggLRlYayjI",
+   "name": "Richard Williams",
+   "value": 5000.0,
    "stage": "New Lead",
    "owner": "Tym M",
-   "days": 6,
+   "days": 3,
    "tasks": 1,
-   "flag": "New Lead \u00b7 6d no stage move"
+   "flag": "New Lead \u00b7 3d no stage move"
   },
   {
    "id": "m950aGZ3dTlfvhVAFHZW",
@@ -192,9 +202,9 @@
    "flag": "New Lead \u00b7 3d no stage move"
   },
   {
-   "id": "eG53FBQBtdggLRlYayjI",
-   "name": "Richard Williams",
-   "value": 5000.0,
+   "id": "JXcZLMnIWSz0HEMLWVna",
+   "name": "Andre Chisholm - Front walkway (Angi)",
+   "value": 0.0,
    "stage": "New Lead",
    "owner": "Tym M",
    "days": 2,
@@ -202,29 +212,29 @@
    "flag": "New Lead \u00b7 2d no stage move"
   },
   {
-   "id": "fXuH2bfqmYp7wBntilH5",
-   "name": "Angel Bustamante - Garage or shop foundation",
-   "value": 0.0,
-   "stage": "New Lead",
-   "owner": "Tym M",
-   "days": 1,
-   "tasks": 1,
-   "flag": null
-  },
-  {
-   "id": "JXcZLMnIWSz0HEMLWVna",
-   "name": "Andre Chisholm - Front walkway (Angi)",
-   "value": 0.0,
-   "stage": "New Lead",
-   "owner": "Tym M",
-   "days": 1,
-   "tasks": 1,
-   "flag": null
-  },
-  {
    "id": "gec5jejlBrU0KjedXVCt",
    "name": "James Jackson - Lift pad (Angi)",
    "value": 0.0,
+   "stage": "New Lead",
+   "owner": "Tym M",
+   "days": 1,
+   "tasks": 1,
+   "flag": null
+  },
+  {
+   "id": "phsZuT1cRIVsZLYm66wU",
+   "name": "Diane Lawler - Driveway, patio or slab",
+   "value": 0.0,
+   "stage": "New Lead",
+   "owner": "Tym M",
+   "days": 0,
+   "tasks": 1,
+   "flag": null
+  },
+  {
+   "id": "pzhLz4QLgETyTgTtaP0B",
+   "name": "Ginny Barnes",
+   "value": 5000.0,
    "stage": "New Lead",
    "owner": "Tym M",
    "days": 0,
@@ -237,7 +247,7 @@
    "value": 5000.0,
    "stage": "Contacted/Working on It",
    "owner": "Tym M",
-   "days": 6,
+   "days": 7,
    "tasks": 1,
    "flag": null
   },
@@ -272,14 +282,24 @@
    "flag": null
   },
   {
+   "id": "fXuH2bfqmYp7wBntilH5",
+   "name": "Angel Bustamante - Garage or shop foundation",
+   "value": 0.0,
+   "stage": "Contacted/Working on It",
+   "owner": "Tym M",
+   "days": 0,
+   "tasks": 1,
+   "flag": null
+  },
+  {
    "id": "dBxJXNKoVZJxH0p53YrQ",
    "name": "Scott Walker - CY Phoenix pool infill RFP",
    "value": 0.0,
    "stage": "Appointment Set",
    "owner": "Joshua Z",
-   "days": 49,
+   "days": 50,
    "tasks": 0,
-   "flag": "Appointment Set \u00b7 49d no stage move"
+   "flag": "Appointment Set \u00b7 50d no stage move"
   },
   {
    "id": "ASKSPramnWcZQ13nCi5H",
@@ -287,9 +307,9 @@
    "value": 186322.45,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 56,
+   "days": 57,
    "tasks": 0,
-   "flag": "Estimate Sent \u00b7 56d no stage move"
+   "flag": "Estimate Sent \u00b7 57d no stage move"
   },
   {
    "id": "GwvnkJcpubxENiShkBwY",
@@ -297,9 +317,9 @@
    "value": 25479.87,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 15,
+   "days": 16,
    "tasks": 0,
-   "flag": "Estimate Sent \u00b7 15d no stage move"
+   "flag": "Estimate Sent \u00b7 16d no stage move"
   },
   {
    "id": "iuc75JwAjU4AdDE30j8U",
@@ -307,9 +327,9 @@
    "value": 31650.0,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 14,
+   "days": 15,
    "tasks": 0,
-   "flag": "Estimate Sent \u00b7 14d no stage move"
+   "flag": "Estimate Sent \u00b7 15d no stage move"
   },
   {
    "id": "I3fOtlM2JgpGWHVWwYpO",
@@ -317,9 +337,9 @@
    "value": 36910.0,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 8,
+   "days": 9,
    "tasks": 0,
-   "flag": "Estimate Sent \u00b7 8d no stage move"
+   "flag": "Estimate Sent \u00b7 9d no stage move"
   },
   {
    "id": "5COLUGbDHlytXSL6OGkO",
@@ -327,9 +347,9 @@
    "value": 152700.0,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 8,
+   "days": 9,
    "tasks": 0,
-   "flag": "Estimate Sent \u00b7 8d no stage move"
+   "flag": "Estimate Sent \u00b7 9d no stage move"
   },
   {
    "id": "ga2iUuIRhoCER3a2Y3oS",
@@ -337,9 +357,9 @@
    "value": 254210.0,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 8,
+   "days": 9,
    "tasks": 1,
-   "flag": "Estimate Sent \u00b7 8d no stage move"
+   "flag": "Estimate Sent \u00b7 9d no stage move"
   },
   {
    "id": "vBYhd6A8y0LpXPSVPFMo",
@@ -347,9 +367,9 @@
    "value": 5000.0,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Tym M",
-   "days": 7,
+   "days": 8,
    "tasks": 0,
-   "flag": "Estimate Sent \u00b7 7d no stage move"
+   "flag": "Estimate Sent \u00b7 8d no stage move"
   },
   {
    "id": "Z88z3Fai3jq3V2hbwxse",
@@ -357,9 +377,9 @@
    "value": 67350.0,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 6,
+   "days": 7,
    "tasks": 0,
-   "flag": "Estimate sent, no follow-up task"
+   "flag": "Estimate Sent \u00b7 7d no stage move"
   },
   {
    "id": "VMhlq325x3k4q6QqpM9x",
@@ -367,7 +387,7 @@
    "value": 25000.0,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 2,
+   "days": 3,
    "tasks": 0,
    "flag": "Estimate sent, no follow-up task"
   },
@@ -377,19 +397,9 @@
    "value": 140532.77,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 1,
+   "days": 2,
    "tasks": 0,
    "flag": "Estimate sent, no follow-up task"
-  },
-  {
-   "id": "W6Jx7ONCophUEarwyxhK",
-   "name": "Ray Tabassian",
-   "value": 54313.93,
-   "stage": "Estimate Sent/Follow Up",
-   "owner": "Joshua Z",
-   "days": 1,
-   "tasks": 1,
-   "flag": null
   },
   {
    "id": "Y3tia7S9AxDiq6o0sc3o",
@@ -397,7 +407,7 @@
    "value": 12200.0,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 1,
+   "days": 2,
    "tasks": 0,
    "flag": "Estimate sent, no follow-up task"
   },
@@ -407,7 +417,7 @@
    "value": 110000.0,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
-   "days": 1,
+   "days": 2,
    "tasks": 0,
    "flag": "Estimate sent, no follow-up task"
   },
@@ -417,7 +427,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Nehemiah",
-   "days": 112,
+   "days": 113,
    "tasks": 1,
    "flag": null
   },
@@ -427,7 +437,7 @@
    "value": 13000.0,
    "stage": "Long-Term Nurture",
    "owner": "Nehemiah",
-   "days": 112,
+   "days": 113,
    "tasks": 1,
    "flag": null
   },
@@ -437,7 +447,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Nehemiah",
-   "days": 72,
+   "days": 73,
    "tasks": 1,
    "flag": null
   },
@@ -447,7 +457,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Nehemiah",
-   "days": 69,
+   "days": 70,
    "tasks": 1,
    "flag": null
   },
@@ -457,7 +467,7 @@
    "value": 22000.0,
    "stage": "Long-Term Nurture",
    "owner": "Nehemiah",
-   "days": 64,
+   "days": 65,
    "tasks": 1,
    "flag": null
   },
@@ -467,7 +477,7 @@
    "value": 13340.0,
    "stage": "Long-Term Nurture",
    "owner": "TC",
-   "days": 51,
+   "days": 52,
    "tasks": 1,
    "flag": null
   },
@@ -477,7 +487,7 @@
    "value": 16200.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 51,
+   "days": 52,
    "tasks": 0,
    "flag": null
   },
@@ -487,7 +497,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 49,
+   "days": 50,
    "tasks": 0,
    "flag": null
   },
@@ -497,7 +507,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 44,
+   "days": 45,
    "tasks": 0,
    "flag": null
   },
@@ -507,7 +517,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 40,
+   "days": 41,
    "tasks": 1,
    "flag": null
   },
@@ -517,7 +527,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 40,
+   "days": 41,
    "tasks": 1,
    "flag": null
   },
@@ -527,7 +537,7 @@
    "value": 11000.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 29,
+   "days": 30,
    "tasks": 0,
    "flag": null
   },
@@ -537,7 +547,7 @@
    "value": 0.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 29,
+   "days": 30,
    "tasks": 0,
    "flag": null
   },
@@ -547,7 +557,7 @@
    "value": 28000.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 23,
+   "days": 24,
    "tasks": 0,
    "flag": null
   },
@@ -557,7 +567,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 21,
+   "days": 22,
    "tasks": 1,
    "flag": null
   },
@@ -567,7 +577,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 20,
+   "days": 21,
    "tasks": 1,
    "flag": null
   },
@@ -577,7 +587,7 @@
    "value": 0.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 14,
+   "days": 15,
    "tasks": 1,
    "flag": null
   },
@@ -587,7 +597,7 @@
    "value": 0.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 8,
+   "days": 9,
    "tasks": 1,
    "flag": null
   },
@@ -597,7 +607,7 @@
    "value": 8000.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 8,
+   "days": 9,
    "tasks": 1,
    "flag": null
   },
@@ -607,7 +617,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 7,
+   "days": 8,
    "tasks": 1,
    "flag": null
   },
@@ -617,7 +627,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 7,
+   "days": 8,
    "tasks": 1,
    "flag": null
   },
@@ -627,7 +637,7 @@
    "value": 13800.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 6,
+   "days": 7,
    "tasks": 0,
    "flag": null
   },
@@ -637,7 +647,7 @@
    "value": 5000.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 6,
+   "days": 7,
    "tasks": 1,
    "flag": null
   },
@@ -647,7 +657,7 @@
    "value": 8200.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 3,
+   "days": 4,
    "tasks": 0,
    "flag": null
   },
@@ -657,7 +667,7 @@
    "value": 0.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 1,
+   "days": 2,
    "tasks": 1,
    "flag": null
   },
@@ -667,7 +677,7 @@
    "value": 0.0,
    "stage": "Long-Term Nurture",
    "owner": "Tym M",
-   "days": 1,
+   "days": 2,
    "tasks": 0,
    "flag": null
   },
@@ -677,7 +687,7 @@
    "value": 7235.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 1,
+   "days": 2,
    "tasks": 1,
    "flag": null
   },
@@ -687,7 +697,7 @@
    "value": 35000.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 1,
+   "days": 2,
    "tasks": 0,
    "flag": null
   },
@@ -697,7 +707,7 @@
    "value": 70000.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 1,
+   "days": 2,
    "tasks": 0,
    "flag": null
   },
@@ -707,7 +717,7 @@
    "value": 125000.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 1,
+   "days": 2,
    "tasks": 0,
    "flag": null
   },
@@ -717,7 +727,7 @@
    "value": 81450.0,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 1,
+   "days": 2,
    "tasks": 0,
    "flag": null
   },
@@ -727,8 +737,18 @@
    "value": 11333.5,
    "stage": "Long-Term Nurture",
    "owner": "Joshua Z",
-   "days": 1,
+   "days": 2,
    "tasks": 0,
+   "flag": null
+  },
+  {
+   "id": "W6Jx7ONCophUEarwyxhK",
+   "name": "Ray Tabassian",
+   "value": 54313.93,
+   "stage": "Long-Term Nurture",
+   "owner": "Joshua Z",
+   "days": 0,
+   "tasks": 1,
    "flag": null
   },
   {
@@ -737,7 +757,7 @@
    "value": 5000.0,
    "stage": "Lost",
    "owner": "Nehemiah",
-   "days": 117,
+   "days": 118,
    "tasks": 0,
    "flag": "In Lost stage but status open"
   }
@@ -877,15 +897,6 @@
    "overdue": true,
    "notes": "Watchman 12/11 8:40 AM AZ: No-answer cadence OFF, engaged. D0 done 12/10: Angi WF texts 5:05 PM, Tym call 5:08 PM (51s; Tym's 5:11 PM text says he left a VM) + texts 5:11 and 5:13 PM asking for the PDF and photos. James emailed tc@ 5:14 PM with 'Nickerson Backyard Concrete or Pavers.pdf' (850 to 1,120 SF backyard concrete or pavers, porch raise for drainage, path, alley). Tym and Sales Manager are working it in #cornerstone-ops (12/11 3:56 AM thread): Sales Manager drafted a 'we're reviewing it' email for Tym's send OK. Next: send that reply, then book a site visit with Joshua. Watchman is not",
    "draft": ""
-  },
-  {
-   "title": "Billing: Bill Eversman collect Completion (CBC-2026-AFF326-D4) at final walkthrough \u2014 C-31",
-   "contact": "Bill Eversman",
-   "owner": "Tym M",
-   "due": "2026-12-13T00:00:00.000Z",
-   "overdue": true,
-   "notes": "Next action: collect Payment 4 of 4 (Completion, 25%), $9,500, due at the final walkthrough per signed Proposal CBC-2026-AFF326 REV 11-04 (Sheet 03). Install wraps Sat 12/12 per Nehemiah (Field Supervisor 12/11); walkthrough date not set yet. Draft invoice /workspace/invoices/CBC-2026-AFF326-D4-invoice.pdf is in the 12/11 Billing thread in #cornerstone-ops, NOT sent; it goes out from tc@ only after Joshua or Tym says \"approved\". Owner: Tym coordinates the Zelle (to tc@cornerstonebuildcompany.com, Cornerstone Build Company LLC) or a check pickup (payable to Cornerstone Build Company) at the wal",
-   "draft": "Hi Bill, the crew is wrapping up your driveway. When we do the final walkthrough, the last payment from the invoice we emailed is due. Zelle works great, or we can grab a check while we're there. Thanks!"
   },
   {
    "title": "Follow up 12/15 \u2014 carport site visit (Ruth Meyerpeter)",
@@ -1149,15 +1160,6 @@
    "draft": ""
   },
   {
-   "title": "Lead chase D0 - Angel Bustamante - call + VM + text, log outcome",
-   "contact": "Angel Bustamante",
-   "owner": "Tym M",
-   "due": "2026-12-23T07:00:00.000Z",
-   "overdue": true,
-   "notes": "New lead: call, leave VM, send text. Log the call outcome in GHL notes.",
-   "draft": ""
-  },
-  {
    "title": "Lead chase - James Jackson - engaged: set Thursday 12/24 call time, log outcome",
    "contact": "James Jackson",
    "owner": "Tym M",
@@ -1176,12 +1178,39 @@
    "draft": ""
   },
   {
+   "title": "Lead chase D0 - Ginny Barnes - call + VM + text, log outcome",
+   "contact": "Ginny Barnes",
+   "owner": "Tym M",
+   "due": "2026-12-25T07:00:00.000Z",
+   "overdue": true,
+   "notes": "New lead: call, leave VM, send text. Log the call outcome in GHL notes.",
+   "draft": ""
+  },
+  {
+   "title": "Lead chase D0 - Diane Lawler - call + VM + text, log outcome",
+   "contact": "Diane Lawler",
+   "owner": "Tym M",
+   "due": "2026-12-26T07:00:00.000Z",
+   "overdue": false,
+   "notes": "New lead: call, leave VM, send text. Log the call outcome in GHL notes.",
+   "draft": ""
+  },
+  {
    "title": "Lead chase hold - Jessica Aaron - backyard concrete on Monterey St, check in after Christmas",
    "contact": "Jessica Aaron",
    "owner": "Tym M",
    "due": "2026-12-28T18:00:00.000Z",
    "overdue": false,
    "notes": "Dated hold: 12/17 7:57 AM she asked us to check in after Christmas (medical appointments). Backyard project at the Monterey St property; driveway was quoted before.",
+   "draft": ""
+  },
+  {
+   "title": "Lead chase - Angel Bustamante - engaged: ballpark ($45k-$60k) sent 12/24, replied Thx; log next step or book visit",
+   "contact": "Angel Bustamante",
+   "owner": "Tym M",
+   "due": "2026-12-28T18:00:00.000Z",
+   "overdue": false,
+   "notes": "Tym called 12/24 10:48 AM AZ and sent $45k-$60k monolithic slab ballpark for 2,400 sq ft foundation at 10:56 AM; Angel replied 'Thx' at 10:59 AM. Follow up Mon 12/28 on plans or site visit.",
    "draft": ""
   },
   {
@@ -1302,23 +1331,23 @@
    "draft": ""
   }
  ],
- "overdue": 48,
+ "overdue": 47,
  "playbook": {
   "Joshua Z": [
-   "Ken Gross - New home foundation (Estimate Sent/Follow Up, $254,210): Estimate Sent \u00b7 8d no stage move",
-   "Timothy W Werner (Estimate Sent/Follow Up, $186,322): Estimate Sent \u00b7 56d no stage move",
-   "Mario Rivas - Marana Foundation (Estimate Sent/Follow Up, $152,700): Estimate Sent \u00b7 8d no stage move",
+   "Ken Gross - New home foundation (Estimate Sent/Follow Up, $254,210): Estimate Sent \u00b7 9d no stage move",
+   "Timothy W Werner (Estimate Sent/Follow Up, $186,322): Estimate Sent \u00b7 57d no stage move",
+   "Mario Rivas - Marana Foundation (Estimate Sent/Follow Up, $152,700): Estimate Sent \u00b7 9d no stage move",
    "Thomas Zieske (Estimate Sent/Follow Up, $140,533): Estimate sent, no follow-up task",
    "Todd Canale (Estimate Sent/Follow Up, $110,000): Estimate sent, no follow-up task",
-   "John Lohse (Estimate Sent/Follow Up, $67,350): Estimate sent, no follow-up task"
+   "John Lohse (Estimate Sent/Follow Up, $67,350): Estimate Sent \u00b7 7d no stage move"
   ],
   "Tym M": [
-   "Yom S (New Lead, $5,000): New Lead \u00b7 18d no stage move",
-   "Annette Calia (New Lead, $5,000): New Lead \u00b7 15d no stage move",
-   "Billy No (New Lead, $5,000): New Lead \u00b7 9d no stage move",
-   "Richard Williams (New Lead, $5,000): New Lead \u00b7 2d no stage move",
-   "Corinne Davies (Estimate Sent/Follow Up, $5,000): Estimate Sent \u00b7 7d no stage move",
-   "Kevin Cooke - Garage or shop foundation (New Lead, $0): New Lead \u00b7 27d no stage move"
+   "Yom S (New Lead, $5,000): New Lead \u00b7 19d no stage move",
+   "Annette Calia (New Lead, $5,000): New Lead \u00b7 16d no stage move",
+   "Billy No (New Lead, $5,000): New Lead \u00b7 10d no stage move",
+   "Richard Williams (New Lead, $5,000): New Lead \u00b7 3d no stage move",
+   "Corinne Davies (Estimate Sent/Follow Up, $5,000): Estimate Sent \u00b7 8d no stage move",
+   "Kevin Cooke - Garage or shop foundation (New Lead, $0): New Lead \u00b7 28d no stage move"
   ],
   "Nehemiah": [
    "Quinton C Kubicek (Lost, $5,000): In Lost stage but status open"
@@ -1490,11 +1519,15 @@
  "risks": [
   {
    "type": "Estimate no follow-up",
-   "text": "Thomas Zieske \u2014 $140,533, 1d in Estimate Sent, no open task (Joshua Z)"
+   "text": "Thomas Zieske \u2014 $140,533, 2d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Stale",
-   "text": "Richard Williams \u2014 New Lead \u00b7 2d no stage move, $5,000 (Tym M)"
+   "text": "Andre Chisholm - Front walkway (Angi) \u2014 New Lead \u00b7 2d no stage move, $0 (Tym M)"
+  },
+  {
+   "type": "Stale",
+   "text": "Richard Williams \u2014 New Lead \u00b7 3d no stage move, $5,000 (Tym M)"
   },
   {
    "type": "Stale",
@@ -1510,107 +1543,111 @@
   },
   {
    "type": "Stale",
-   "text": "Jeff Johnson - Garage or shop foundation \u2014 New Lead \u00b7 6d no stage move, $0 (Tym M)"
+   "text": "Jeff Johnson - Garage or shop foundation \u2014 New Lead \u00b7 7d no stage move, $0 (Tym M)"
+  },
+  {
+   "type": "Stale",
+   "text": "John Lohse \u2014 Estimate Sent \u00b7 7d no stage move, $67,350 (Joshua Z)"
   },
   {
    "type": "Estimate no follow-up",
-   "text": "John Lohse \u2014 $67,350, 6d in Estimate Sent, no open task (Joshua Z)"
+   "text": "John Lohse \u2014 $67,350, 7d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Stale",
-   "text": "Billy No \u2014 New Lead \u00b7 9d no stage move, $5,000 (Tym M)"
+   "text": "Billy No \u2014 New Lead \u00b7 10d no stage move, $5,000 (Tym M)"
   },
   {
    "type": "Stale",
-   "text": "Mark Killian - Backyard ADU \u2014 New Lead \u00b7 9d no stage move, $0 (Tym M)"
+   "text": "Mark Killian - Backyard ADU \u2014 New Lead \u00b7 10d no stage move, $0 (Tym M)"
   },
   {
    "type": "Stale",
-   "text": "Angel Niebla - New home foundation \u2014 New Lead \u00b7 12d no stage move, $0 (Tym M)"
+   "text": "Angel Niebla - New home foundation \u2014 New Lead \u00b7 13d no stage move, $0 (Tym M)"
   },
   {
    "type": "Stale",
-   "text": "Annette Calia \u2014 New Lead \u00b7 15d no stage move, $5,000 (Tym M)"
+   "text": "Annette Calia \u2014 New Lead \u00b7 16d no stage move, $5,000 (Tym M)"
   },
   {
    "type": "Stale",
-   "text": "Jack R Yelp \u2014 New Lead \u00b7 16d no stage move, $0 (Tym M)"
+   "text": "Jack R Yelp \u2014 New Lead \u00b7 17d no stage move, $0 (Tym M)"
   },
   {
    "type": "Estimate no follow-up",
-   "text": "John Schnak - Garage or shop foundation \u2014 $25,000, 2d in Estimate Sent, no open task (Joshua Z)"
+   "text": "John Schnak - Garage or shop foundation \u2014 $25,000, 3d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Stale",
-   "text": "Yom S \u2014 New Lead \u00b7 18d no stage move, $5,000 (Tym M)"
+   "text": "Yom S \u2014 New Lead \u00b7 19d no stage move, $5,000 (Tym M)"
   },
   {
    "type": "Stale",
-   "text": "Lorie Houck - New home foundation \u2014 Estimate Sent \u00b7 14d no stage move, $31,650 (Joshua Z)"
+   "text": "Lorie Houck - New home foundation \u2014 Estimate Sent \u00b7 15d no stage move, $31,650 (Joshua Z)"
   },
   {
    "type": "Estimate no follow-up",
-   "text": "Lorie Houck - New home foundation \u2014 $31,650, 14d in Estimate Sent, no open task (Joshua Z)"
+   "text": "Lorie Houck - New home foundation \u2014 $31,650, 15d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Stale",
-   "text": "Corinne Davies \u2014 Estimate Sent \u00b7 7d no stage move, $5,000 (Tym M)"
+   "text": "Corinne Davies \u2014 Estimate Sent \u00b7 8d no stage move, $5,000 (Tym M)"
   },
   {
    "type": "Estimate no follow-up",
-   "text": "Corinne Davies \u2014 $5,000, 7d in Estimate Sent, no open task (Tym M)"
+   "text": "Corinne Davies \u2014 $5,000, 8d in Estimate Sent, no open task (Tym M)"
   },
   {
    "type": "Stale",
-   "text": "Dustin Durfey - ADU Arizona slab pad (Mesa) \u2014 Estimate Sent \u00b7 8d no stage move, $36,910 (Joshua Z)"
+   "text": "Dustin Durfey - ADU Arizona slab pad (Mesa) \u2014 Estimate Sent \u00b7 9d no stage move, $36,910 (Joshua Z)"
   },
   {
    "type": "Estimate no follow-up",
-   "text": "Dustin Durfey - ADU Arizona slab pad (Mesa) \u2014 $36,910, 8d in Estimate Sent, no open task (Joshua Z)"
+   "text": "Dustin Durfey - ADU Arizona slab pad (Mesa) \u2014 $36,910, 9d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Stale",
-   "text": "Mario Rivas - Marana Foundation \u2014 Estimate Sent \u00b7 8d no stage move, $152,700 (Joshua Z)"
+   "text": "Mario Rivas - Marana Foundation \u2014 Estimate Sent \u00b7 9d no stage move, $152,700 (Joshua Z)"
   },
   {
    "type": "Estimate no follow-up",
-   "text": "Mario Rivas - Marana Foundation \u2014 $152,700, 8d in Estimate Sent, no open task (Joshua Z)"
+   "text": "Mario Rivas - Marana Foundation \u2014 $152,700, 9d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Stale",
-   "text": "Michelle Hendrey \u2014 Estimate Sent \u00b7 15d no stage move, $25,480 (Joshua Z)"
+   "text": "Michelle Hendrey \u2014 Estimate Sent \u00b7 16d no stage move, $25,480 (Joshua Z)"
   },
   {
    "type": "Estimate no follow-up",
-   "text": "Michelle Hendrey \u2014 $25,480, 15d in Estimate Sent, no open task (Joshua Z)"
+   "text": "Michelle Hendrey \u2014 $25,480, 16d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Stale",
-   "text": "Deb Fiorentino - Addition or ADU foundation \u2014 New Lead \u00b7 26d no stage move, $0 (Tym M)"
+   "text": "Deb Fiorentino - Addition or ADU foundation \u2014 New Lead \u00b7 27d no stage move, $0 (Tym M)"
   },
   {
    "type": "Stale",
-   "text": "Kevin Cooke - Garage or shop foundation \u2014 New Lead \u00b7 27d no stage move, $0 (Tym M)"
+   "text": "Kevin Cooke - Garage or shop foundation \u2014 New Lead \u00b7 28d no stage move, $0 (Tym M)"
   },
   {
    "type": "Stale",
-   "text": "Ken Gross - New home foundation \u2014 Estimate Sent \u00b7 8d no stage move, $254,210 (Joshua Z)"
+   "text": "Ken Gross - New home foundation \u2014 Estimate Sent \u00b7 9d no stage move, $254,210 (Joshua Z)"
   },
   {
    "type": "Stale",
-   "text": "Scott Walker - CY Phoenix pool infill RFP \u2014 Appointment Set \u00b7 49d no stage move, $0 (Joshua Z)"
+   "text": "Scott Walker - CY Phoenix pool infill RFP \u2014 Appointment Set \u00b7 50d no stage move, $0 (Joshua Z)"
   },
   {
    "type": "Stale",
-   "text": "Timothy W Werner \u2014 Estimate Sent \u00b7 56d no stage move, $186,322 (Joshua Z)"
+   "text": "Timothy W Werner \u2014 Estimate Sent \u00b7 57d no stage move, $186,322 (Joshua Z)"
   },
   {
    "type": "Estimate no follow-up",
-   "text": "Timothy W Werner \u2014 $186,322, 56d in Estimate Sent, no open task (Joshua Z)"
+   "text": "Timothy W Werner \u2014 $186,322, 57d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Estimate no follow-up",
-   "text": "Jeff Bristol \u2014 $12,200, 1d in Estimate Sent, no open task (Joshua Z)"
+   "text": "Jeff Bristol \u2014 $12,200, 2d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Misfiled",
@@ -1618,7 +1655,7 @@
   },
   {
    "type": "Estimate no follow-up",
-   "text": "Todd Canale \u2014 $110,000, 1d in Estimate Sent, no open task (Joshua Z)"
+   "text": "Todd Canale \u2014 $110,000, 2d in Estimate Sent, no open task (Joshua Z)"
   }
  ]
 }
