@@ -1,10 +1,10 @@
 {
  "generatedAt": "2026-12-28T08:31-07:00",
  "kpi": {
-  "open_count": 69,
-  "open_value": 1708227.52,
-  "active_count": 68,
-  "active_value": 1703227.52,
+  "open_count": 71,
+  "open_value": 1711027.52,
+  "active_count": 70,
+  "active_value": 1706027.52,
   "won_count": 31,
   "won_value": 354757.95,
   "lost_count": 396,
@@ -12,8 +12,8 @@
  },
  "by_stage": {
   "New Lead": {
-   "count": 17,
-   "value": 25000.0,
+   "count": 19,
+   "value": 35000.0,
    "color": "#DC2626"
   },
   "Contacted/Working on It": {
@@ -23,7 +23,7 @@
   },
   "Appointment Set": {
    "count": 1,
-   "value": 0.0,
+   "value": 5000.0,
    "color": "#CA8A04"
   },
   "Needs Proposal": {
@@ -32,12 +32,12 @@
    "color": "#64748B"
   },
   "Estimate Sent/Follow Up": {
-   "count": 12,
-   "value": 1047355.0900000001,
+   "count": 11,
+   "value": 1035155.0900000001,
    "color": "#4F46E5"
   },
   "Long-Term Nurture": {
-   "count": 33,
+   "count": 34,
    "value": 577872.43,
    "color": "#64748B"
   },
@@ -53,13 +53,13 @@
   }
  },
  "owners": {
-  "Tym M": {
-   "count": 34,
-   "value": 118000.0
-  },
   "Joshua Z": {
    "count": 28,
-   "value": 1521887.52
+   "value": 1514687.52
+  },
+  "Tym M": {
+   "count": 36,
+   "value": 128000.0
   },
   "TC": {
    "count": 1,
@@ -100,16 +100,6 @@
    "days": 22,
    "tasks": 1,
    "flag": "New Lead \u00b7 22d no stage move"
-  },
-  {
-   "id": "XIkpRZHKSdXZCYucoyEB",
-   "name": "Jack R Yelp",
-   "value": 0.0,
-   "stage": "New Lead",
-   "owner": "Tym M",
-   "days": 20,
-   "tasks": 1,
-   "flag": "New Lead \u00b7 20d no stage move"
   },
   {
    "id": "tDWqIhXsqfXeXIwJzGfE",
@@ -217,9 +207,9 @@
    "value": 0.0,
    "stage": "New Lead",
    "owner": "Tym M",
-   "days": 4,
+   "days": 5,
    "tasks": 1,
-   "flag": "New Lead \u00b7 4d no stage move"
+   "flag": "New Lead \u00b7 5d no stage move"
   },
   {
    "id": "phsZuT1cRIVsZLYm66wU",
@@ -240,6 +230,36 @@
    "days": 3,
    "tasks": 1,
    "flag": "New Lead \u00b7 3d no stage move"
+  },
+  {
+   "id": "Kr8AgqwChOXwTeWMXBOI",
+   "name": "Alan R Dingman - New home foundation",
+   "value": 0.0,
+   "stage": "New Lead",
+   "owner": "Tym M",
+   "days": 2,
+   "tasks": 1,
+   "flag": "New Lead \u00b7 2d no stage move"
+  },
+  {
+   "id": "jk8lqNM6ZzuUuDRAh1q5",
+   "name": "Keith Seay",
+   "value": 5000.0,
+   "stage": "New Lead",
+   "owner": "Tym M",
+   "days": 1,
+   "tasks": 1,
+   "flag": null
+  },
+  {
+   "id": "S8FreJmapFgQwqBQclkx",
+   "name": "Robert Olson",
+   "value": 5000.0,
+   "stage": "New Lead",
+   "owner": "Tym M",
+   "days": 1,
+   "tasks": 1,
+   "flag": null
   },
   {
    "id": "Qqfs1yLUsBLqbyAcC1ZX",
@@ -288,18 +308,18 @@
    "stage": "Contacted/Working on It",
    "owner": "Tym M",
    "days": 3,
-   "tasks": 1,
+   "tasks": 2,
    "flag": null
   },
   {
-   "id": "dBxJXNKoVZJxH0p53YrQ",
-   "name": "Scott Walker - CY Phoenix pool infill RFP",
-   "value": 0.0,
+   "id": "4q8ZFeLdGYYObhrogdVa",
+   "name": "Contrial Davis",
+   "value": 5000.0,
    "stage": "Appointment Set",
    "owner": "Joshua Z",
-   "days": 53,
-   "tasks": 0,
-   "flag": "Appointment Set \u00b7 53d no stage move"
+   "days": 1,
+   "tasks": 1,
+   "flag": null
   },
   {
    "id": "ASKSPramnWcZQ13nCi5H",
@@ -395,16 +415,6 @@
    "id": "bppHKpeirTa7cptoidNb",
    "name": "Thomas Zieske",
    "value": 140532.77,
-   "stage": "Estimate Sent/Follow Up",
-   "owner": "Joshua Z",
-   "days": 5,
-   "tasks": 0,
-   "flag": "Estimate sent, no follow-up task"
-  },
-  {
-   "id": "Y3tia7S9AxDiq6o0sc3o",
-   "name": "Jeff Bristol",
-   "value": 12200.0,
    "stage": "Estimate Sent/Follow Up",
    "owner": "Joshua Z",
    "days": 5,
@@ -752,6 +762,16 @@
    "flag": null
   },
   {
+   "id": "dBxJXNKoVZJxH0p53YrQ",
+   "name": "Scott Walker - CY Phoenix pool infill RFP",
+   "value": 0.0,
+   "stage": "Long-Term Nurture",
+   "owner": "Joshua Z",
+   "days": 2,
+   "tasks": 0,
+   "flag": null
+  },
+  {
    "id": "wuoaFoqNfVDTszH2Xe0z",
    "name": "Quinton C Kubicek",
    "value": 5000.0,
@@ -1016,15 +1036,6 @@
    "draft": ""
   },
   {
-   "title": "Lead chase - Jack R (Yelp) - engaged: get pricing from Sales Manager, then follow up (he decides in a few days)",
-   "contact": "Jack R Yelp",
-   "owner": "Tym M",
-   "due": "2026-12-17T18:00:00.000Z",
-   "overdue": true,
-   "notes": "Watchman 12/16 8:40 AM AZ: Tym posted Jack's call summary in #cornerstone-ops 12/15 12:59 PM (two 13x26 carport kits, about 27x27 slab + walkway, open to asphalt, decides in a few days) and asked Sales Manager for pricing. Joshua call 1:37 PM (36s, outcome not logged). Next: pricing back, then Tym follows up.\n---\nWatchman 12/15 8:40 AM AZ: No touch logged in GHL Mon 12/14. Rolled to today 11 AM.\n---\nWatchman 12/14 8:50 AM AZ: No new touch or call notes in GHL since 12/9. Rolled to today: log 12/9 call notes, book carport visit.\n---\nWatchman 12/10 8:45 AM AZ: Joshua put Jack on his 12/9 sales c",
-   "draft": ""
-  },
-  {
    "title": "Lead chase - Linda Bailey - engaged: holiday reply (front yard slope, trench to pond, gravel drive), reply draft in Slack",
    "contact": "Linda Bailey",
    "owner": "Tym M",
@@ -1187,10 +1198,55 @@
    "draft": ""
   },
   {
+   "title": "Lead chase - Angel Bustamante - call about missing plans",
+   "contact": "Angel Bustamante",
+   "owner": "Tym M",
+   "due": "2026-12-25T17:06:00.000Z",
+   "overdue": true,
+   "notes": "Lead said they have plans but none came through. Call about missing plans.",
+   "draft": ""
+  },
+  {
    "title": "Lead chase D0 - Diane Lawler - call + VM + text, log outcome",
    "contact": "Diane Lawler",
    "owner": "Tym M",
    "due": "2026-12-26T07:00:00.000Z",
+   "overdue": true,
+   "notes": "New lead: call, leave VM, send text. Log the call outcome in GHL notes.",
+   "draft": ""
+  },
+  {
+   "title": "Lead chase D0 - Alan R Dingman - call + VM + text, log outcome",
+   "contact": "Alan R Dingman",
+   "owner": "Tym M",
+   "due": "2026-12-26T07:00:00.000Z",
+   "overdue": true,
+   "notes": "New lead: call, leave VM, send text. Log the call outcome in GHL notes.",
+   "draft": ""
+  },
+  {
+   "title": "Lead chase D0 - Robert Olson - call + VM + text, log outcome",
+   "contact": "Robert Olson",
+   "owner": "Tym M",
+   "due": "2026-12-27T07:00:00.000Z",
+   "overdue": true,
+   "notes": "New lead: call, leave VM, send text. Log the call outcome in GHL notes.",
+   "draft": ""
+  },
+  {
+   "title": "Lead chase D0 - Keith Seay - call + VM + text, log outcome",
+   "contact": "Keith Seay",
+   "owner": "Tym M",
+   "due": "2026-12-27T07:00:00.000Z",
+   "overdue": true,
+   "notes": "New lead: call, leave VM, send text. Log the call outcome in GHL notes.",
+   "draft": ""
+  },
+  {
+   "title": "Lead chase D0 - Contrial Davis - call + VM + text, log outcome",
+   "contact": "Contrial Davis",
+   "owner": "Tym M",
+   "due": "2026-12-27T07:00:00.000Z",
    "overdue": true,
    "notes": "New lead: call, leave VM, send text. Log the call outcome in GHL notes.",
    "draft": ""
@@ -1331,7 +1387,7 @@
    "draft": ""
   }
  ],
- "overdue": 48,
+ "overdue": 52,
  "playbook": {
   "Joshua Z": [
    "Ken Gross - New home foundation (Estimate Sent/Follow Up, $254,210): Estimate Sent \u00b7 12d no stage move",
@@ -1519,6 +1575,10 @@
  "risks": [
   {
    "type": "Stale",
+   "text": "Alan R Dingman - New home foundation \u2014 New Lead \u00b7 2d no stage move, $0 (Tym M)"
+  },
+  {
+   "type": "Stale",
    "text": "Diane Lawler - Driveway, patio or slab \u2014 New Lead \u00b7 3d no stage move, $0 (Tym M)"
   },
   {
@@ -1527,7 +1587,7 @@
   },
   {
    "type": "Stale",
-   "text": "James Jackson - Lift pad (Angi) \u2014 New Lead \u00b7 4d no stage move, $0 (Tym M)"
+   "text": "James Jackson - Lift pad (Angi) \u2014 New Lead \u00b7 5d no stage move, $0 (Tym M)"
   },
   {
    "type": "Estimate no follow-up",
@@ -1580,10 +1640,6 @@
   {
    "type": "Stale",
    "text": "Annette Calia \u2014 New Lead \u00b7 19d no stage move, $5,000 (Tym M)"
-  },
-  {
-   "type": "Stale",
-   "text": "Jack R Yelp \u2014 New Lead \u00b7 20d no stage move, $0 (Tym M)"
   },
   {
    "type": "Estimate no follow-up",
@@ -1647,19 +1703,11 @@
   },
   {
    "type": "Stale",
-   "text": "Scott Walker - CY Phoenix pool infill RFP \u2014 Appointment Set \u00b7 53d no stage move, $0 (Joshua Z)"
-  },
-  {
-   "type": "Stale",
    "text": "Timothy W Werner \u2014 Estimate Sent \u00b7 60d no stage move, $186,322 (Joshua Z)"
   },
   {
    "type": "Estimate no follow-up",
    "text": "Timothy W Werner \u2014 $186,322, 60d in Estimate Sent, no open task (Joshua Z)"
-  },
-  {
-   "type": "Estimate no follow-up",
-   "text": "Jeff Bristol \u2014 $12,200, 5d in Estimate Sent, no open task (Joshua Z)"
   },
   {
    "type": "Misfiled",
